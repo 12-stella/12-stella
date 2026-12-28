@@ -1,98 +1,67 @@
- 
-<div align="center">
+# Gnana Stella P.
 
-# 👋 Hi, I'm Gnana Stella!
+**Aspiring Software Developer | B.Tech Computer Science and Business Systems**
 
-### Software Developer | B.Tech CSBS Student | Technology Enthusiast
+I am a Computer Science and Business Systems student at KGiSL Institute of Technology, passionate about software development and building practical applications that solve real-world problems.
 
-I am an aspiring Software Developer passionate about building practical applications and solving real-world problems through technology.
+I enjoy exploring new technologies, developing applications, and continuously improving my technical and problem-solving skills.
 
-I enjoy learning new technologies, developing user-friendly applications, and continuously improving my technical and problem-solving skills.
+## About Me
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/12-stella)
+- Currently pursuing B.Tech in Computer Science and Business Systems.
+- Interested in Software Development and Web Technologies.
+- Strengthening my programming and application development skills.
+- Interested in building practical, user-focused software solutions.
+- Open to learning opportunities and professional collaborations.
 
-</div>
-
----
-
-## 👩‍💻 About Me
-
-- 🎓 B.Tech Computer Science and Business Systems student.
-- 🏫 KGiSL Institute of Technology.
-- 💻 Interested in Software Development and Web Technologies.
-- 🌱 Currently strengthening my Java, React.js and SQL skills.
-- 🚀 Working on projects that solve real-world problems.
-- 🤝 Open to learning, collaboration and new opportunities.
-
----
-
-## 🛠️ Technical Skills
+## Technical Skills
 
 **Programming Languages**
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+Java | Python | JavaScript | SQL
 
-**Web Technologies**
+**Frameworks & Technologies**
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+React.js | Flask | MySQL
 
-**Tools & Technologies**
+**Tools**
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+Git | GitHub | Visual Studio Code | Google Colab
 
----
+**Core Concepts**
 
-## 🚀 Featured Projects
+Object-Oriented Programming | Data Structures and Algorithms (Basics) | DBMS | SDLC
 
-### 🛍️ SmartBuy – Product Comparison Assistant
-A product comparison application designed to help users compare products and make smarter purchasing decisions.
+## Projects
 
-**Technology:** React.js, JavaScript
+**SmartBuy – Product Comparison Assistant**
 
-### 📸 LensFlow – Photo Editing & Design Platform
-A web-based platform focused on photo editing and creative photo design workflows.
+A web application designed to help users compare products and make informed purchasing decisions.
 
-### 📍 PhotoSpot – Location-Based Photography Discovery
-A platform for discovering interesting photography locations across Tamil Nadu.
+Technologies: React.js, JavaScript
 
-### 🤖 Intelligent Multi-Agent System
-An AI-based project focused on autonomous task planning and execution using multiple specialized agents.
+**LensFlow – Photo Editing and Design Platform**
 
----
+A web-based platform designed to support photo editing and creative photo design workflows.
 
-## 📊 GitHub Statistics
+Technologies: React.js, JavaScript
 
-<div align="center">
+**PhotoSpot – Photography Location Discovery Platform**
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=12-stella&show_icons=true&theme=tokyonight&hide_border=true)
+A location-based platform for discovering interesting photography destinations across Tamil Nadu.
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=12-stella&layout=compact&theme=tokyonight&hide_border=true)
+Technologies: React.js, JavaScript, Node.js, MongoDB
 
-![GitHub Streak](https://streak-stats.demolab.com?user=12-stella&theme=tokyonight&hide_border=true)
+**Intelligent Multi-Agent System for Autonomous Task Planning and Execution**
 
-</div>
+An AI-based system designed to coordinate multiple specialized agents for autonomous task planning, execution, and validation.
+
+## Connect With Me
+
+- **LinkedIn:** [Gnana Stella](https://www.linkedin.com/in/gnana-stella-p-350656337/)
+- **GitHub:** [12-stella](https://github.com/12-stella)
+- **Location:** Coimbatore, Tamil Nadu, India
 
 ---
 
-## 🌐 Let's Connect
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/gnana-stella-p-350656337/)
-
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/12-stella)
-
-📍 Coimbatore, Tamil Nadu, India
-
-### ✨ Always Learning. Always Building. Always Growing.
-
-</div>
+*Continuously learning, building, and growing as a software developer.*
